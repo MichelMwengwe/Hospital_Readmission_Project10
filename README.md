@@ -1,5 +1,15 @@
 # Hospital Readmission Risk Prediction
 
+## Project Team
+
+- **Michel Mpundu Mwengwe**
+- **Paul Kapya Mwengwe**
+
+**Course:** Graduate Principles of Data Science  
+**Project:** Project 10 — Hospital Readmission Risk Prediction  
+**Semester:** Fall 2026
+
+
 ## Project Overview
 
 This project investigates whether historical hospital encounter data
