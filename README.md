@@ -23,6 +23,14 @@ selection strategies.
 This is an educational, retrospective analysis and is not intended
 for clinical decision-making.
 
+## Project Demonstration
+
+Watch our video demonstration of the Hospital
+Readmission Risk Prediction project, including
+the interactive decision-support dashboard.
+
+[Watch the Demo on YouTube](https://youtu.be/VTLoUsycH8A)
+
 ## Dataset
 
 Source: UCI Diabetes 130-US Hospitals (1999–2008)
